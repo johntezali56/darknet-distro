@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "product": "DARKNET",
+  "release_version": "1.0.0-bootstrap",
+  "app_id": "jp.darknet.efootball",
+  "minimum_app_version": "2.0.0",
+  "status": "bootstrap-only",
+  "assets": [],
+  "database": {
+    "file": "darknet.sqlite3",
+    "schema_version": 1,
+    "sha256": null,
+    "required": false,
+    "status": "not-published"
+  },
+  "notes": "No runtime assets or database are published yet. This manifest is a bootstrap contract, not a usable game release."
+}
